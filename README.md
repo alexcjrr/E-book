@@ -1,6 +1,6 @@
 ## 📘 O Código Raiz — E-book HTML
 
-Este repositório contém o e-book “O Código Raiz: Dominando o HTML para o Frontend”, um material didático criado para ajudar iniciantes a entenderem os fundamentos do HTML e HTML5 de forma simples e objetiva.
+Este repositório contém o e-book “O Código Raiz: Dominando o HTML para o Front-end”, um material didático criado para ajudar iniciantes a entenderem os fundamentos do HTML e HTML5 de forma simples e objetiva.
 
 ---
 
